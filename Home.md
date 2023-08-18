@@ -27,7 +27,9 @@
 - Tensorflow, Pytorch 경험 해보신 분
 - Transformer, Anaconda 경험자
 - 원활한 커뮤니케이션 능력
+
 ---
+
 ### 이스트소프트 / 백엔드 개발 (신입)
 #### JD
 - 신규 AI 서비스 프로젝트 기능을 구현합니다.
