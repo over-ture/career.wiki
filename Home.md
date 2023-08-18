@@ -273,3 +273,20 @@ C. 백엔드 개발자 기술 질문: 15개 중 8개 이상 잘 대답할 수 �
 
 ---
 
+### 어터 / 백엔드 개발자(Python, Django)
+
+#### JD
+- HTML, CSS, Javascript, jQuery, Python, Django를 이용한 웹 개발을 담당합니다.
+- Django REST Framework를 이용한 API 개발을 진행합니다.
+- 팀원과 협력하여 문제를 해결하고 프로젝트를 완성합니다.
+
+#### Requirements
+- HTML, CSS, Javascript, jQuery, Python, Django에 능숙한 분
+- Django REST Framework를 이용한 API 개발 경험이 있는 분
+
+#### GtH
+- Python과 Django를 이용한 웹 개발 경험이 3년 이상 있는 분
+- 데이터베이스 최적화에 대한 이해와 경험이 있으신 분
+- AWS 환경 구성 경험이 있으신 분
+
+---
