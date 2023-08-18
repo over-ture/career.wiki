@@ -61,3 +61,31 @@
 - 테스트 코드를 적극적으로 작성하시는 분
 
 - RabbitMQ 등을 활용한 비동기 메시지 기반 개발 경험이 있으신 분
+
+---
+
+### 데이터비 / 백엔드 엔지니어 (Python)
+#### JD
+`Python` `REST API` `Redis` `RabbitMQ` `SQL`
+ - 영어 문법 검사기 ‘엔그램’ 서비스 백엔드 개발
+
+#### Requirements
+
+- 비동기처리에 대한 이해
+
+- 네트워크 및 웹서비스에 대한 이해
+
+- 텍스트 데이터에 대한 처리 경험
+
+#### Good to have
+- REST API에 대한 이해
+
+- 자연어 처리 및 딥러닝 모델에 대한 이해
+
+- RDS SQL에 대한 이해
+
+- Redis 사용경험
+
+- RabbitMQ 메시지큐에 대한 이해
+
+- multi-threadding / multi-processing 개발 경험
